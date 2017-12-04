@@ -1,5 +1,6 @@
 # Map Properties
 All known properties that are applied directly to the Map itself
+* [BrookSounds](https://github.com/Entoarox/StardewMapProperties/wiki/Map-Properties#brooksounds)
 ***
 ## BrookSounds
 * Type: Repeating sequence
